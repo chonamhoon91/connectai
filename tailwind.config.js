@@ -1,0 +1,25 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      fontFamily: {
+        sans: ['Inter', 'sans-serif'],
+        mono: ['JetBrains Mono', 'monospace'],
+        display: ['Space Grotesk', 'sans-serif'],
+      },
+      colors: {
+        brand: {
+          dark: '#0F172A',
+          primary: '#256AF4',
+          accent: '#A855F7',
+          surface: '#1E293B',
+        }
+      }
+    },
+  },
+  plugins: [],
+}
